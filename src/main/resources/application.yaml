@@ -1,0 +1,21 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: restful-finals
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ems_db
+    username: postgres
+    password: 123
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  security:
+    oauth2:
+      resource-server:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/springb
+keycloak:
+  server-url: http://localhost:8080
