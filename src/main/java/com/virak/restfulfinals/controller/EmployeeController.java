@@ -55,7 +55,7 @@ public class EmployeeController {
         employeeService.delete(id);
     }
     // Search by Name:
-    @GetMapping("/search")
+    @GetMapping("/api/v1/search")
     public Object searchEmployee(@RequestParam String name) {
         return employeeService.searchByName(name);
     }

@@ -30,7 +30,7 @@ public class DepartmentController {
     public void delete(@PathVariable Integer id) {
         departmentService.delete(id);
     }
-    @GetMapping("/search")
+    @GetMapping("/api/v1/search")
     public List<Department> searchByName(@RequestParam String name) {
         return departmentService.searchByName(name);
     }

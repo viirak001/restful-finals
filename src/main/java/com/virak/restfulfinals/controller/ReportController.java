@@ -21,7 +21,7 @@ public class ReportController {
                 .body(data);
     }
     // Example endpoint to generate Excel:
-    @PostMapping("/employees/excel")
+    @PostMapping("/api/v1/employees/excel")
     public ResponseEntity<byte[]> exportEmployeesExcel(@RequestBody ReportFilterDTO filter) {
         byte[] data = reportService.exportExcel(filter);
         return ResponseEntity.ok()
@@ -29,7 +29,7 @@ public class ReportController {
                 .body(data);
     }
     // Example endpoint to generate PDF:
-    @PostMapping("/employees/pdf")
+    @PostMapping("/api/v1/employees/pdf")
     public ResponseEntity<byte[]> exportEmployeesPdf(@RequestBody ReportFilterDTO filter) {
         byte[] data = reportService.exportPdf(filter);
         return ResponseEntity.ok()
